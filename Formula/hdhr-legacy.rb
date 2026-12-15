@@ -1,8 +1,8 @@
 class HdhrLegacy < Formula
   desc "Scan and register channel lineups for legacy HDHomeRun tuners without Windows"
   homepage "https://github.com/bwente/hdhr-legacy"
-  url "https://github.com/bwente/hdhr-legacy/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "1caab349a0020ef96c1a6097295b3573d9ca11a698e7f16e99b7cca9ade989ed"
+  url "https://github.com/bwente/hdhr-legacy/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "a9ebc22643d5fca14d84f208f1195b331e8650f67c057ffd5179cc8964ab680f"
   license "LGPL-2.1-or-later"
 
   depends_on xcode: ["16.0", :build]
